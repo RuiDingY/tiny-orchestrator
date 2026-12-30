@@ -1,0 +1,8 @@
+{
+  "agents": {"Codex":{"provider":"codex","calls":2},"Antigravity":{"provider":"agy","calls":2}},
+  "advisors": [],
+  "implementer": "Codex",
+  "reviewers": ["Antigravity","Codex"],
+  "required": ["Antigravity","Codex"],
+  "paused": []
+}

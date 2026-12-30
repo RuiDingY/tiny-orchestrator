@@ -1,0 +1,8 @@
+{
+  "agents": {"Antigravity":{"provider":"agy","calls":4},"Claude":{"provider":"claude","calls":4},"Codex":{"provider":"codex","calls":8}},
+  "advisors": [],
+  "implementer": "Codex",
+  "reviewers": ["Antigravity","Claude","Codex"],
+  "required": ["Antigravity","Claude","Codex"],
+  "paused": []
+}

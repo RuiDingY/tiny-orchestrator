@@ -1,0 +1,12 @@
+{
+  "agents": {
+    "Codex": {"provider": "codex", "calls": 2},
+    "Google": {"provider": "agy", "calls": 2},
+    "Claude": {"provider": "claude", "calls": 2}
+  },
+  "advisors": ["Google", "Claude"],
+  "implementer": "Codex",
+  "reviewers": ["Codex", "Google", "Claude"],
+  "required": ["Codex", "Google", "Claude"],
+  "paused": ["Claude"]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Consensus"
+  short_description: "Preview and run bounded cross-CLI code reviews"
+  default_prompt: "Use $local-consensus to preview a review of my changes."
