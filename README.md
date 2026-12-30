@@ -1,37 +1,21 @@
 # Local Consensus
 
-Codex writes. Reviewers must approve the same Git tree. Optional repairs
-send blockers back to Codex. Existing changes get review only.
+Coordinate code reviews across Codex, Claude Code and Antigravity without copy-pasting feedback.
 
-[Skill](skills/local-consensus/SKILL.md) · [Installer](install-skill.sh) · [Guide](GUIDE.md)
+Every reviewer you choose must approve the same version. On new tasks, Codex can fix blockers and request fresh votes. Existing changes get review only.
 
-## Install
+## Quick start
 
-Use a trusted macOS or Linux checkout, Python 3.9+, Git and authenticated
-CLIs. The runner is free. You supply CLI quota and cover provider costs.
-
-| Host | Command |
-| --- | --- |
-| Codex | `sh install-skill.sh codex` |
-| Claude Code | `sh install-skill.sh claude` |
-| Antigravity and Gemini CLI | `sh install-skill.sh agy` once |
-
-Or use npm for Codex.
+Requires macOS or Linux, Python 3.9+, Git and authenticated agent CLIs.
 
 ```sh
-npx skills@1.13.1 add ./skills/local-consensus -g -a codex
+npx skills@1.13.1 add RuiDingY/tiny-orchestrator --skill local-consensus
 ```
 
-Try “Use local-consensus to preview a Claude and Codex review” in a new session.
+In a new session, ask “Use local-consensus to preview a review by Claude and Codex.”
 
-## What leaves your machine
+[Skills.sh](https://skills.sh/ruidingy/tiny-orchestrator/local-consensus) · [Guide](GUIDE.md) · [Shell installer](install-skill.sh) (`sh install-skill.sh codex` from a trusted checkout)
 
-The [runner](skills/local-consensus/scripts/orchestrator.py) uses Python's
-standard library with no telemetry or direct network calls. [Agent CLIs](skills/local-consensus/scripts/adapters.py)
-may send code to providers. Check nonignored new files for secrets.
-Keep CLI safeguards enabled. Optional tests run with your privileges.
+**Privacy** · The local runner uses only Python’s standard library. No telemetry or direct network calls. Agent CLIs may share code, including untracked files, and use your quota. Tests run with your privileges.
 
-## Contributions welcome
-
-Small PRs, zero new dependencies. Test fixes and explain permission or
-data sharing changes. Run `python3 -B -m unittest -q`.
+**Contributing** · Small PRs welcome. Test fixes, explain permission changes and add no dependencies.
